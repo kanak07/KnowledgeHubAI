@@ -1,0 +1,14 @@
+# .NET
+api/**/bin/
+api/**/obj/
+*.user
+
+# Next.js
+web/.next/
+web/node_modules/
+web/.env*.local
+
+# General
+.vs/
+.vscode/
+*.log
