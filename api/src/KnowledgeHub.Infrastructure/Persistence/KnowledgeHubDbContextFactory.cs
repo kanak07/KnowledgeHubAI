@@ -9,7 +9,7 @@ public sealed class KnowledgeHubDbContextFactory : IDesignTimeDbContextFactory<K
     public KnowledgeHubDbContext CreateDbContext(string[] args)
     {
         var connectionString = Environment.GetEnvironmentVariable("ConnectionStrings__Default")
-            ?? "Host=localhost;Port=5432;Database=knowledgehub;Username=knowledgehub;Password=knowledgehub";
+            ?? "Host=localhost;Port=5433;Database=knowledgehub;Username=knowledgehub;Password=knowledgehub";
 
         var options = new DbContextOptionsBuilder<KnowledgeHubDbContext>()
             .UseNpgsql(connectionString)

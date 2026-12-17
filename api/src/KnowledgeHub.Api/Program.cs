@@ -115,6 +115,7 @@ app.MapGet("/health", async (KnowledgeHubDbContext db, CancellationToken cancell
 .WithOpenApi();
 
 app.MapAuthEndpoints();
+app.MapAiEndpoints();
 
 try
 {

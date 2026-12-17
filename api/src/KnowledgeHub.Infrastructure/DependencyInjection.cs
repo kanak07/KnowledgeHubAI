@@ -2,6 +2,7 @@ using System.Security.Claims;
 using System.Text;
 using KnowledgeHub.Application.Abstractions;
 using KnowledgeHub.Application.Auth;
+using KnowledgeHub.Infrastructure.Ai;
 using KnowledgeHub.Infrastructure.Auth;
 using KnowledgeHub.Infrastructure.Identity;
 using KnowledgeHub.Infrastructure.Persistence;
@@ -58,6 +59,7 @@ public static class DependencyInjection
             });
 
         services.AddAuthorization();
+        services.AddLlm(configuration);
         return services;
     }
 }

@@ -23,6 +23,7 @@
   <ItemGroup>
     <ProjectReference Include="..\..\src\KnowledgeHub.Domain\KnowledgeHub.Domain.csproj" />
     <ProjectReference Include="..\..\src\KnowledgeHub.Application\KnowledgeHub.Application.csproj" />
+    <ProjectReference Include="..\..\src\KnowledgeHub.Infrastructure\KnowledgeHub.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
